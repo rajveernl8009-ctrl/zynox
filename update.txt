@@ -1,4 +1,4 @@
 version=3.0.0
 url=https://raw.githubusercontent.com/rajveernl8009-ctrl/zynox/main/Zynox.exe
-sha256=B750477D7033921ED6C1DA75333609FE0C49095520BAB6609537BEF64E876B2C
+sha256=DD35FD20893ACFEDD0C3F2E4DAFA844D7952EC1ADDE7C784C4E1CAFA4105F431
 notes=New notification system, smoother update checks and cleaner messages.
